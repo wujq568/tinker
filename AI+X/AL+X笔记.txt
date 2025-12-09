@@ -1,0 +1,50 @@
+第一节
+int LED
+void setup()
+{
+}//初始化
+void loop()
+{
+}//循环
+digitalWrite(引脚，电势)
+delay(时间)
+第二节
+if函数
+for函数
+while函数
+PWM
+注意：Arduino Uno的D3,D5,D6,D9,10,D11的接口为PWM引脚（既有波浪大的）
+analogWrite(引脚，dutyCycle)0——225=0%——100%
+for(int a=0;a<255;a+)
+{
+analogWrite(3,a);
+delay(8);
+}
+有前缀A的引脚自动被视作输入模式
+电位器
+两边为供电引脚，中间为数据引脚
+analogRead(引脚）
+int val=0;
+void setup()
+{
+Serial.begin(9600);
+}
+void loop()
+{
+Serial.println();
+int a=val*25.5/102.4;
+}
+digitalRead(引脚）//读取该引脚的数字信号
+按钮
+pin=digitalRead(an);
+if (pin==1)
+{
+while (pin==1)
+{
+pin=digitalRead(an);
+delay(20);
+}
+number++;
+Serial.println(nummber);
+
+
